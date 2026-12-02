@@ -1,0 +1,56 @@
+<svg width="900" height="108" viewBox="0 0 900 108" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Build. Learn. Improve. — Thanks for visiting!">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="900" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1020"/>
+      <stop offset="50%" stop-color="#14182e"/>
+      <stop offset="100%" stop-color="#0d1020"/>
+    </linearGradient>
+    <linearGradient id="fLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="70%" stop-color="#7dcfff"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fWave" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.16"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect width="900" height="108" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .quote {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      fill: #c0caf5;
+      letter-spacing: 1px;
+    }
+    .sub {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 12px;
+      fill: #7dcfff;
+    }
+    @keyframes fSlide {
+      0% { transform: translateX(0px); }
+      50% { transform: translateX(-40px); }
+      100% { transform: translateX(0px); }
+    }
+    .f-wave { animation: fSlide 11s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect width="900" height="108" fill="url(#fBg)"/>
+    <g class="f-wave">
+      <path d="M-50 38 C 160 12, 340 62, 540 28 C 720 -2, 840 44, 980 22 L 980 0 L -50 0 Z" fill="url(#fWave)"/>
+    </g>
+    <text x="450" y="54" text-anchor="middle" class="quote">Build. Learn. Improve.</text>
+    <text x="450" y="78" text-anchor="middle" class="sub">Thanks for visiting my profile — let's build something impactful together!</text>
+    <rect x="0" y="105.5" width="900" height="2.5" fill="url(#fLine)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="106.5" rx="13.5" stroke="#292e42" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,187 @@
+<svg width="900" height="240" viewBox="0 0 900 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nurdiansyah Pratama — Informatics Engineering Student, Web and Mobile Developer, UI/UX Enthusiast">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1020"/>
+      <stop offset="50%" stop-color="#14182e"/>
+      <stop offset="100%" stop-color="#111426"/>
+    </linearGradient>
+    <radialGradient id="orbLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 50) rotate(35) scale(280 180)">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 190) rotate(-20) scale(310 190)">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbCenter" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(460 110) scale(240 110)">
+      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="220" y1="75" x2="680" y2="125" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#c0caf5"/>
+      <stop offset="100%" stop-color="#7dcfff"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="75%" stop-color="#7dcfff"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0" y1="180" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="900" y1="190" x2="0" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#7aa2f7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0.14"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#7aa2f7" fill-opacity="0.13"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="900" height="240" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 40px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 14.5px;
+      font-weight: 500;
+      fill: #a9b1d6;
+      letter-spacing: 0.3px;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      fill: #787c99;
+    }
+    .pill-text {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      fill: #9ece6a;
+      letter-spacing: 0.6px;
+    }
+    .tag-text {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 500;
+      fill: #c0caf5;
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes driftWave {
+      0% { transform: translateX(0px); }
+      50% { transform: translateX(-45px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes driftWaveRev {
+      0% { transform: translateX(-35px); }
+      50% { transform: translateX(15px); }
+      100% { transform: translateX(-35px); }
+    }
+    @keyframes shimmer {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    .pulse-dot { animation: pulseDot 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .wave-1 { animation: driftWave 12s ease-in-out infinite; }
+    .wave-2 { animation: driftWaveRev 16s ease-in-out infinite; }
+    .spark-1 { animation: floatSlow 4.5s ease-in-out infinite, shimmer 3.2s ease-in-out infinite; }
+    .spark-2 { animation: floatSlow 5.8s ease-in-out infinite 1.1s, shimmer 3.8s ease-in-out infinite 0.7s; }
+    .spark-3 { animation: floatSlow 5.0s ease-in-out infinite 2.0s, shimmer 4.1s ease-in-out infinite 1.4s; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background -->
+    <rect width="900" height="240" fill="url(#bgGrad)"/>
+    <rect width="900" height="240" fill="url(#dotGrid)"/>
+    <rect width="900" height="240" fill="url(#orbLeft)"/>
+    <rect width="900" height="240" fill="url(#orbRight)"/>
+    <rect width="900" height="240" fill="url(#orbCenter)"/>
+
+    <!-- Top glowing border line -->
+    <rect x="0" y="0" width="900" height="2.5" fill="url(#accentLine)"/>
+
+    <!-- Animated ambient waves at bottom -->
+    <g class="wave-1">
+      <path d="M-60 205 C 120 170, 260 232, 460 198 C 660 164, 800 226, 980 195 L 980 250 L -60 250 Z" fill="url(#waveGrad1)"/>
+    </g>
+    <g class="wave-2">
+      <path d="M-60 218 C 160 240, 320 182, 520 212 C 720 242, 840 186, 980 210 L 980 250 L -60 250 Z" fill="url(#waveGrad2)"/>
+    </g>
+
+    <!-- Decorative floating sparks -->
+    <g class="spark-1">
+      <circle cx="92" cy="96" r="2.2" fill="#7dcfff"/>
+      <circle cx="92" cy="96" r="6" fill="#7dcfff" fill-opacity="0.18"/>
+    </g>
+    <g class="spark-2">
+      <circle cx="812" cy="86" r="2.5" fill="#bb9af7"/>
+      <circle cx="812" cy="86" r="7" fill="#bb9af7" fill-opacity="0.18"/>
+    </g>
+    <g class="spark-3">
+      <circle cx="770" cy="148" r="2" fill="#7aa2f7"/>
+      <circle cx="138" cy="158" r="2" fill="#9ece6a"/>
+    </g>
+
+    <!-- Top chrome bar -->
+    <circle cx="28" cy="26" r="5" fill="#f7768e" fill-opacity="0.85"/>
+    <circle cx="46" cy="26" r="5" fill="#e0af68" fill-opacity="0.85"/>
+    <circle cx="64" cy="26" r="5" fill="#9ece6a" fill-opacity="0.85"/>
+    <text x="84" y="30" class="mono">nurdiansyah@github  ~/profile</text>
+
+    <!-- Status Pill (top right) -->
+    <rect x="684" y="15" width="192" height="24" rx="12" fill="#9ece6a" fill-opacity="0.10" stroke="#9ece6a" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="700" cy="27" r="4" fill="#9ece6a" class="pulse-dot"/>
+    <text x="712" y="30.5" class="pill-text">OPEN TO COLLABORATION</text>
+
+    <!-- Subtle divider -->
+    <line x1="20" y1="48" x2="880" y2="48" stroke="#292e42" stroke-width="1" stroke-opacity="0.7"/>
+
+    <!-- Main Hero Text -->
+    <text x="450" y="109" text-anchor="middle" fill="url(#titleGrad)" class="title">Nurdiansyah Pratama</text>
+    <rect x="330" y="122" width="240" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+    <!-- Subtitle -->
+    <text x="450" y="150" text-anchor="middle" class="subtitle">Informatics Engineering Student  ·  Web &amp; Mobile Developer  ·  UI/UX Enthusiast</text>
+
+    <!-- Tech Pill Row -->
+    <g transform="translate(150, 173)">
+      <rect x="0" y="0" width="90" height="26" rx="13" fill="#1f2335" stroke="#7aa2f7" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="45" y="16.5" text-anchor="middle" class="tag-text">Web Dev</text>
+
+      <rect x="102" y="0" width="114" height="26" rx="13" fill="#1f2335" stroke="#bb9af7" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="159" y="16.5" text-anchor="middle" class="tag-text">Mobile · Kotlin</text>
+
+      <rect x="228" y="0" width="94" height="26" rx="13" fill="#1f2335" stroke="#7dcfff" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="275" y="16.5" text-anchor="middle" class="tag-text">UI/UX Figma</text>
+
+      <rect x="334" y="0" width="134" height="26" rx="13" fill="#1f2335" stroke="#9ece6a" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="401" y="16.5" text-anchor="middle" class="tag-text">AI &amp; Smartwatches</text>
+
+      <rect x="480" y="0" width="120" height="26" rx="13" fill="#1f2335" stroke="#e0af68" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="540" y="16.5" text-anchor="middle" class="tag-text">IoT &amp; Automation</text>
+    </g>
+  </g>
+
+  <!-- Outer Crisp Border -->
+  <rect x="0.75" y="0.75" width="898.5" height="238.5" rx="15.5" stroke="#292e42" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,104 @@
+<svg width="900" height="255" viewBox="0 0 900 255" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nurdiansyah Pratama 30-Day Contribution Activity Graph">
+  <defs>
+    <linearGradient id="gTop" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#7dcfff"/>
+    </linearGradient>
+    <linearGradient id="strokeGrad" x1="54.0" y1="0" x2="868.0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="55%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#7dcfff"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="74.0" x2="0" y2="214.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#bb9af7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#131624" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="gClip"><rect width="900" height="255" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .g-title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px; font-weight: 700; fill: #7dcfff;
+    }
+    .pill-lbl {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 10.5px; font-weight: 600;
+    }
+    .axis-lbl {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 10.5px; fill: #787c99;
+    }
+    .peak-lbl {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 9.5px; font-weight: 700; fill: #e0d4ff;
+    }
+    @keyframes peakPulse {
+      0%, 100% { opacity: 0.22; }
+      50% { opacity: 0.55; }
+    }
+    .peak-halo { animation: peakPulse 2.4s ease-in-out infinite; }
+  </style>
+  <g clip-path="url(#gClip)">
+    <rect width="900" height="255" fill="#131624"/>
+    <rect x="0" y="0" width="900" height="3" fill="url(#gTop)"/>
+
+    <text x="24" y="34" class="g-title">Contribution Activity Graph (Last 30 Days)</text>
+
+    <!-- Summary pills -->
+    <rect x="536" y="17" width="120" height="22" rx="11" fill="#7aa2f7" fill-opacity="0.12" stroke="#7aa2f7" stroke-opacity="0.35"/>
+    <text x="596" y="31.5" text-anchor="middle" class="pill-lbl" fill="#7aa2f7">77 Contribs</text>
+
+    <rect x="666" y="17" width="104" height="22" rx="11" fill="#bb9af7" fill-opacity="0.12" stroke="#bb9af7" stroke-opacity="0.35"/>
+    <text x="718" y="31.5" text-anchor="middle" class="pill-lbl" fill="#bb9af7">Peak 17/day</text>
+
+    <rect x="780" y="17" width="96" height="22" rx="11" fill="#9ece6a" fill-opacity="0.12" stroke="#9ece6a" stroke-opacity="0.35"/>
+    <text x="828" y="31.5" text-anchor="middle" class="pill-lbl" fill="#9ece6a">Streak 6d</text>
+
+    <line x1="24" y1="48" x2="876" y2="48" stroke="#292e42" stroke-width="1"/>
+
+    <!-- Gridlines & Y axis -->
+    <line x1="54.0" y1="214.0" x2="868.0" y2="214.0" stroke="#292e42" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="44.0" y="218.0" text-anchor="end" class="axis-lbl">0</text>
+    <line x1="54.0" y1="179.0" x2="868.0" y2="179.0" stroke="#292e42" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="44.0" y="183.0" text-anchor="end" class="axis-lbl">5</text>
+    <line x1="54.0" y1="144.0" x2="868.0" y2="144.0" stroke="#292e42" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="44.0" y="148.0" text-anchor="end" class="axis-lbl">10</text>
+    <line x1="54.0" y1="109.0" x2="868.0" y2="109.0" stroke="#292e42" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="44.0" y="113.0" text-anchor="end" class="axis-lbl">15</text>
+    <line x1="54.0" y1="74.0" x2="868.0" y2="74.0" stroke="#292e42" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="44.0" y="78.0" text-anchor="end" class="axis-lbl">20</text>
+
+    <!-- Area + Curve -->
+    <path d="M 54.00 214.00 C 63.36 214.00, 72.71 214.00, 82.07 214.00 C 91.43 214.00, 100.78 214.00, 110.14 214.00 C 119.49 214.00, 128.85 214.00, 138.21 214.00 C 147.56 214.00, 156.92 214.00, 166.28 214.00 C 175.63 214.00, 184.99 214.00, 194.34 214.00 C 203.70 214.00, 213.06 214.00, 222.41 214.00 C 231.77 214.00, 241.13 214.00, 250.48 214.00 C 259.84 214.00, 269.20 214.00, 278.55 214.00 C 287.91 214.00, 297.26 214.00, 306.62 214.00 C 315.98 214.00, 325.33 214.00, 334.69 214.00 C 344.05 214.00, 353.40 214.00, 362.76 214.00 C 372.11 214.00, 381.47 214.00, 390.83 214.00 C 400.18 214.00, 409.54 214.00, 418.90 214.00 C 428.25 214.00, 437.61 207.00, 446.97 207.00 C 456.32 207.00, 465.68 214.00, 475.03 214.00 C 484.39 214.00, 493.75 204.67, 503.10 200.00 C 512.46 195.33, 521.82 194.09, 531.17 186.00 C 540.53 177.91, 549.89 95.00, 559.24 95.00 C 568.60 95.00, 577.95 174.69, 587.31 179.00 C 596.67 183.31, 606.02 182.27, 615.38 186.00 C 624.74 189.73, 634.09 214.00, 643.45 214.00 C 652.80 214.00, 662.16 214.00, 671.52 214.00 C 680.87 214.00, 690.23 214.00, 699.59 214.00 C 708.94 214.00, 718.30 195.33, 727.66 186.00 C 737.01 176.67, 746.37 158.00, 755.72 158.00 C 765.08 158.00, 774.44 158.00, 783.79 158.00 C 793.15 158.00, 802.51 102.00, 811.86 102.00 C 821.22 102.00, 830.57 148.20, 839.93 165.00 C 849.29 181.80, 858.64 193.00, 868.00 207.00 L 868.00 214.00 L 54.00 214.00 Z" fill="url(#areaGrad)"/>
+    <path d="M 54.00 214.00 C 63.36 214.00, 72.71 214.00, 82.07 214.00 C 91.43 214.00, 100.78 214.00, 110.14 214.00 C 119.49 214.00, 128.85 214.00, 138.21 214.00 C 147.56 214.00, 156.92 214.00, 166.28 214.00 C 175.63 214.00, 184.99 214.00, 194.34 214.00 C 203.70 214.00, 213.06 214.00, 222.41 214.00 C 231.77 214.00, 241.13 214.00, 250.48 214.00 C 259.84 214.00, 269.20 214.00, 278.55 214.00 C 287.91 214.00, 297.26 214.00, 306.62 214.00 C 315.98 214.00, 325.33 214.00, 334.69 214.00 C 344.05 214.00, 353.40 214.00, 362.76 214.00 C 372.11 214.00, 381.47 214.00, 390.83 214.00 C 400.18 214.00, 409.54 214.00, 418.90 214.00 C 428.25 214.00, 437.61 207.00, 446.97 207.00 C 456.32 207.00, 465.68 214.00, 475.03 214.00 C 484.39 214.00, 493.75 204.67, 503.10 200.00 C 512.46 195.33, 521.82 194.09, 531.17 186.00 C 540.53 177.91, 549.89 95.00, 559.24 95.00 C 568.60 95.00, 577.95 174.69, 587.31 179.00 C 596.67 183.31, 606.02 182.27, 615.38 186.00 C 624.74 189.73, 634.09 214.00, 643.45 214.00 C 652.80 214.00, 662.16 214.00, 671.52 214.00 C 680.87 214.00, 690.23 214.00, 699.59 214.00 C 708.94 214.00, 718.30 195.33, 727.66 186.00 C 737.01 176.67, 746.37 158.00, 755.72 158.00 C 765.08 158.00, 774.44 158.00, 783.79 158.00 C 793.15 158.00, 802.51 102.00, 811.86 102.00 C 821.22 102.00, 830.57 148.20, 839.93 165.00 C 849.29 181.80, 858.64 193.00, 868.00 207.00" stroke="url(#strokeGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- Data points -->
+    <circle cx="446.97" cy="207.00" r="3.4" fill="#7dcfff" stroke="#131624" stroke-width="1.5"/>
+    <circle cx="503.10" cy="200.00" r="3.4" fill="#7dcfff" stroke="#131624" stroke-width="1.5"/>
+    <circle cx="531.17" cy="186.00" r="3.4" fill="#7dcfff" stroke="#131624" stroke-width="1.5"/>
+    <circle cx="559.24" cy="95.00" r="9" fill="#bb9af7" class="peak-halo"/>
+    <circle cx="559.24" cy="95.00" r="4.5" fill="#bb9af7" stroke="#131624" stroke-width="2"/>
+    <circle cx="587.31" cy="179.00" r="3.4" fill="#7dcfff" stroke="#131624" stroke-width="1.5"/>
+    <circle cx="615.38" cy="186.00" r="3.4" fill="#7dcfff" stroke="#131624" stroke-width="1.5"/>
+    <circle cx="727.66" cy="186.00" r="3.4" fill="#7dcfff" stroke="#131624" stroke-width="1.5"/>
+    <circle cx="755.72" cy="158.00" r="3.4" fill="#7dcfff" stroke="#131624" stroke-width="1.5"/>
+    <circle cx="783.79" cy="158.00" r="3.4" fill="#7dcfff" stroke="#131624" stroke-width="1.5"/>
+    <circle cx="811.86" cy="102.00" r="3.4" fill="#7dcfff" stroke="#131624" stroke-width="1.5"/>
+    <circle cx="839.93" cy="165.00" r="3.4" fill="#7dcfff" stroke="#131624" stroke-width="1.5"/>
+    <circle cx="868.00" cy="207.00" r="3.4" fill="#7dcfff" stroke="#131624" stroke-width="1.5"/>
+    <rect x="525.2" y="68.0" width="68" height="18" rx="9" fill="#1f2335" stroke="#bb9af7" stroke-opacity="0.7"/>
+    <text x="559.2" y="80.5" text-anchor="middle" class="peak-lbl">Peak: 17</text>
+
+    <!-- X axis -->
+    <text x="54.0" y="234.0" text-anchor="middle" class="axis-lbl">Nov 03</text>
+    <text x="194.3" y="234.0" text-anchor="middle" class="axis-lbl">Nov 08</text>
+    <text x="334.7" y="234.0" text-anchor="middle" class="axis-lbl">Nov 13</text>
+    <text x="475.0" y="234.0" text-anchor="middle" class="axis-lbl">Nov 18</text>
+    <text x="615.4" y="234.0" text-anchor="middle" class="axis-lbl">Nov 23</text>
+    <text x="755.7" y="234.0" text-anchor="middle" class="axis-lbl">Nov 28</text>
+    <text x="868.0" y="234.0" text-anchor="middle" class="axis-lbl">Dec 02</text>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="253.5" rx="11.5" stroke="#292e42" stroke-width="1.5"/>
+</svg>
