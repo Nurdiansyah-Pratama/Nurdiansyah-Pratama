@@ -38,30 +38,30 @@
     <!-- Stacked progress bar -->
     <g transform="translate(24, 62)" clip-path="url(#barClip)">
       <rect x="0" y="0" width="447" height="10" fill="#1f2335"/>
-      <rect x="0.00" y="0" width="152.51" height="10" fill="#7355dd"/>
-      <rect x="151.91" y="0" width="104.13" height="10" fill="#f1e05a"/>
-      <rect x="255.44" y="0" width="86.03" height="10" fill="#A97BFF"/>
-      <rect x="340.87" y="0" width="36.79" height="10" fill="#3178c6"/>
-      <rect x="377.07" y="0" width="24.25" height="10" fill="#3572A5"/>
-      <rect x="400.72" y="0" width="19.11" height="10" fill="#e34c26"/>
-      <rect x="419.22" y="0" width="16.06" height="10" fill="#4F5D95"/>
-      <rect x="434.69" y="0" width="12.91" height="10" fill="#b07219"/>
+      <rect x="0.00" y="0" width="151.94" height="10" fill="#7355dd"/>
+      <rect x="151.34" y="0" width="103.74" height="10" fill="#f1e05a"/>
+      <rect x="254.48" y="0" width="85.71" height="10" fill="#A97BFF"/>
+      <rect x="339.59" y="0" width="36.66" height="10" fill="#3178c6"/>
+      <rect x="375.65" y="0" width="25.84" height="10" fill="#3572A5"/>
+      <rect x="400.89" y="0" width="19.04" height="10" fill="#e34c26"/>
+      <rect x="419.33" y="0" width="16.00" height="10" fill="#4F5D95"/>
+      <rect x="434.73" y="0" width="12.87" height="10" fill="#b07219"/>
     </g>
 
     <g transform="translate(24, 104)">
       <circle cx="5" cy="-4" r="4.5" fill="#7355dd"/>
       <text x="17" y="0" class="lang-name">C#</text>
-      <text x="200" y="0" text-anchor="end" class="lang-pct">31.8%</text>
+      <text x="200" y="0" text-anchor="end" class="lang-pct">31.7%</text>
     </g>
     <g transform="translate(264, 104)">
       <circle cx="5" cy="-4" r="4.5" fill="#f1e05a"/>
       <text x="17" y="0" class="lang-name">JavaScript</text>
-      <text x="207" y="0" text-anchor="end" class="lang-pct">21.7%</text>
+      <text x="207" y="0" text-anchor="end" class="lang-pct">21.6%</text>
     </g>
     <g transform="translate(24, 129)">
       <circle cx="5" cy="-4" r="4.5" fill="#A97BFF"/>
       <text x="17" y="0" class="lang-name">Kotlin</text>
-      <text x="200" y="0" text-anchor="end" class="lang-pct">17.9%</text>
+      <text x="200" y="0" text-anchor="end" class="lang-pct">17.8%</text>
     </g>
     <g transform="translate(264, 129)">
       <circle cx="5" cy="-4" r="4.5" fill="#3178c6"/>
@@ -71,7 +71,7 @@
     <g transform="translate(24, 154)">
       <circle cx="5" cy="-4" r="4.5" fill="#3572A5"/>
       <text x="17" y="0" class="lang-name">Python</text>
-      <text x="200" y="0" text-anchor="end" class="lang-pct">5.0%</text>
+      <text x="200" y="0" text-anchor="end" class="lang-pct">5.3%</text>
     </g>
     <g transform="translate(264, 154)">
       <circle cx="5" cy="-4" r="4.5" fill="#e34c26"/>
