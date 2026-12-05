@@ -85,7 +85,7 @@
         <path d="M7.998 1.5c.39 0 .744.236.893.597l1.39 3.368 3.635.29a.966.966 0 0 1 .55 1.696l-2.768 2.37.844 3.553a.966.966 0 0 1-1.44 1.046L8 12.517l-3.102 1.903a.966.966 0 0 1-1.44-1.046l.844-3.553-2.768-2.37a.966.966 0 0 1 .55-1.696l3.635-.29 1.39-3.368a.966.966 0 0 1 .89-.597Z"/>
       </svg>
       <text x="24" y="0" class="stat-label">Current Streak</text>
-      <text x="292" y="0" text-anchor="end" class="stat-val" fill="#e0af68">7 days</text>
+      <text x="292" y="0" text-anchor="end" class="stat-val" fill="#e0af68">0 days</text>
     </g>
 
     <!-- Divider -->
