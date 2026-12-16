@@ -38,12 +38,12 @@
     <!-- Stacked progress bar -->
     <g transform="translate(24, 62)" clip-path="url(#barClip)">
       <rect x="0" y="0" width="447" height="10" fill="#1f2335"/>
-      <rect x="0.00" y="0" width="143.37" height="10" fill="#7355dd"/>
-      <rect x="142.77" y="0" width="97.89" height="10" fill="#f1e05a"/>
-      <rect x="240.06" y="0" width="80.89" height="10" fill="#A97BFF"/>
-      <rect x="320.35" y="0" width="59.92" height="10" fill="#3178c6"/>
-      <rect x="379.67" y="0" width="24.41" height="10" fill="#3572A5"/>
-      <rect x="403.48" y="0" width="18.02" height="10" fill="#e34c26"/>
+      <rect x="0.00" y="0" width="143.33" height="10" fill="#7355dd"/>
+      <rect x="142.73" y="0" width="97.87" height="10" fill="#f1e05a"/>
+      <rect x="240.00" y="0" width="80.87" height="10" fill="#A97BFF"/>
+      <rect x="320.27" y="0" width="59.90" height="10" fill="#3178c6"/>
+      <rect x="379.57" y="0" width="24.52" height="10" fill="#3572A5"/>
+      <rect x="403.49" y="0" width="18.01" height="10" fill="#e34c26"/>
       <rect x="420.90" y="0" width="15.13" height="10" fill="#4F5D95"/>
       <rect x="435.43" y="0" width="12.17" height="10" fill="#b07219"/>
     </g>
