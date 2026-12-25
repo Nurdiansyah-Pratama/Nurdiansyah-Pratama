@@ -38,55 +38,55 @@
     <!-- Stacked progress bar -->
     <g transform="translate(24, 62)" clip-path="url(#barClip)">
       <rect x="0" y="0" width="447" height="10" fill="#1f2335"/>
-      <rect x="0.00" y="0" width="192.19" height="10" fill="#7355dd"/>
-      <rect x="191.59" y="0" width="74.82" height="10" fill="#f1e05a"/>
-      <rect x="265.81" y="0" width="61.85" height="10" fill="#A97BFF"/>
-      <rect x="327.06" y="0" width="50.57" height="10" fill="#3178c6"/>
-      <rect x="377.03" y="0" width="23.50" height="10" fill="#3572A5"/>
-      <rect x="399.94" y="0" width="22.19" height="10" fill="#dea584"/>
-      <rect x="421.52" y="0" width="14.99" height="10" fill="#e34c26"/>
-      <rect x="435.91" y="0" width="11.69" height="10" fill="#4F5D95"/>
+      <rect x="0.00" y="0" width="187.76" height="10" fill="#7355dd"/>
+      <rect x="187.16" y="0" width="73.55" height="10" fill="#f1e05a"/>
+      <rect x="260.11" y="0" width="59.90" height="10" fill="#A97BFF"/>
+      <rect x="319.41" y="0" width="51.13" height="10" fill="#3178c6"/>
+      <rect x="369.94" y="0" width="30.91" height="10" fill="#dea584"/>
+      <rect x="400.25" y="0" width="22.73" height="10" fill="#3572A5"/>
+      <rect x="422.38" y="0" width="14.51" height="10" fill="#e34c26"/>
+      <rect x="436.29" y="0" width="11.31" height="10" fill="#4F5D95"/>
     </g>
 
     <g transform="translate(24, 104)">
       <circle cx="5" cy="-4" r="4.5" fill="#7355dd"/>
       <text x="17" y="0" class="lang-name">C#</text>
-      <text x="200" y="0" text-anchor="end" class="lang-pct">39.9%</text>
+      <text x="200" y="0" text-anchor="end" class="lang-pct">38.9%</text>
     </g>
     <g transform="translate(264, 104)">
       <circle cx="5" cy="-4" r="4.5" fill="#f1e05a"/>
       <text x="17" y="0" class="lang-name">JavaScript</text>
-      <text x="207" y="0" text-anchor="end" class="lang-pct">15.4%</text>
+      <text x="207" y="0" text-anchor="end" class="lang-pct">15.2%</text>
     </g>
     <g transform="translate(24, 129)">
       <circle cx="5" cy="-4" r="4.5" fill="#A97BFF"/>
       <text x="17" y="0" class="lang-name">Kotlin</text>
-      <text x="200" y="0" text-anchor="end" class="lang-pct">12.7%</text>
+      <text x="200" y="0" text-anchor="end" class="lang-pct">12.3%</text>
     </g>
     <g transform="translate(264, 129)">
       <circle cx="5" cy="-4" r="4.5" fill="#3178c6"/>
       <text x="17" y="0" class="lang-name">TypeScript</text>
-      <text x="207" y="0" text-anchor="end" class="lang-pct">10.4%</text>
+      <text x="207" y="0" text-anchor="end" class="lang-pct">10.5%</text>
     </g>
     <g transform="translate(24, 154)">
-      <circle cx="5" cy="-4" r="4.5" fill="#3572A5"/>
-      <text x="17" y="0" class="lang-name">Python</text>
-      <text x="200" y="0" text-anchor="end" class="lang-pct">4.8%</text>
-    </g>
-    <g transform="translate(264, 154)">
       <circle cx="5" cy="-4" r="4.5" fill="#dea584"/>
       <text x="17" y="0" class="lang-name">Rust</text>
-      <text x="207" y="0" text-anchor="end" class="lang-pct">4.5%</text>
+      <text x="200" y="0" text-anchor="end" class="lang-pct">6.3%</text>
+    </g>
+    <g transform="translate(264, 154)">
+      <circle cx="5" cy="-4" r="4.5" fill="#3572A5"/>
+      <text x="17" y="0" class="lang-name">Python</text>
+      <text x="207" y="0" text-anchor="end" class="lang-pct">4.6%</text>
     </g>
     <g transform="translate(24, 179)">
       <circle cx="5" cy="-4" r="4.5" fill="#e34c26"/>
       <text x="17" y="0" class="lang-name">HTML</text>
-      <text x="200" y="0" text-anchor="end" class="lang-pct">3.0%</text>
+      <text x="200" y="0" text-anchor="end" class="lang-pct">2.9%</text>
     </g>
     <g transform="translate(264, 179)">
       <circle cx="5" cy="-4" r="4.5" fill="#4F5D95"/>
       <text x="17" y="0" class="lang-name">PHP</text>
-      <text x="207" y="0" text-anchor="end" class="lang-pct">2.3%</text>
+      <text x="207" y="0" text-anchor="end" class="lang-pct">2.2%</text>
     </g>
   </g>
   <rect x="0.75" y="0.75" width="493.5" height="203.5" rx="11.5" stroke="#292e42" stroke-width="1.5"/>
